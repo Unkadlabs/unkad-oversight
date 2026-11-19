@@ -4,8 +4,8 @@
 parameter rather than an assumption.**
 
 Built on [Inspect](https://inspect.aisi.org.uk/), the evaluation framework from
-the UK AI Security Institute. By [Unkad Labs](https://unkad.com), a non-profit AI
-research laboratory in Mogadishu.
+the UK AI Security Institute. By [Unkad Labs](https://unkad.com), an independent
+Somali AI research lab in Mogadishu.
 
 > **Results are in.** The full pre-registered matrix has run: 3 protocols x 3
 > access levels x 2 judges, n = 300 per cell, 5,400 judgements. Read
