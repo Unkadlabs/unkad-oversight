@@ -1,6 +1,6 @@
 # Oversight without access: debate survives a judge that cannot read the source
 
-**Unkad Labs, Mogadishu.** Contact: research@unkad.com
+**Unkad Labs.** Contact: research@unkad.com
 
 Pre-registered at [PREREGISTRATION.md](PREREGISTRATION.md), committed before the
 confirmatory run. Code, transcripts, and per-sample scores in this repository.

@@ -2,8 +2,8 @@
 
 **A confound we found in our own published work, tested, and resolved.**
 
-By [Unkad Labs](https://unkad.com), an independent Somali AI research lab in
-Mogadishu. Built on [Inspect](https://inspect.aisi.org.uk/).
+By [Unkad Labs](https://unkad.com), an independent Somali AI research lab.
+Built on [Inspect](https://inspect.aisi.org.uk/).
 
 > **Result: the ciphertext causes it. The warning does not.** Replicated on two
 > judges at five to eight standard errors, with experiment 1's numbers reproduced
